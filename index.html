@@ -24,6 +24,7 @@ h1 *,h2 *{font-family:inherit !important;font-weight:inherit !important}
 span[style*="letter-spacing: 3px"],span[style*="letter-spacing:3px"]{display:none !important}
 </style>
 <link rel="stylesheet" href="site.css?v=9">
+<link rel="stylesheet" href="login.css?v=1">
 </head>
 <body>
 <div class="demo-bar">Website demo by <a href="https://saltycodestudio.com">Salty Code Studio</a>. Not the official Telbo site, visit <a href="https://telbo.net">telbo.net</a>.</div>
@@ -58,9 +59,9 @@ span[style*="letter-spacing: 3px"],span[style*="letter-spacing:3px"]{display:non
 <a href="#help" style="padding: 10px 14px; text-decoration: none; color: #16171A; font-size: 18px">Support</a>
 </nav>
 <div style="display: flex; gap: 8px; align-items: center">
-<a href="#quick" style="display: flex; flex-direction: column; align-items: center; gap: 4px; padding: 6px 12px; min-width: 64px; text-decoration: none; color: #16171A; font-size: 13px">
+<a href="#quick" data-open-login style="display: flex; flex-direction: column; align-items: center; gap: 4px; padding: 6px 12px; min-width: 64px; text-decoration: none; color: #16171A; font-size: 13px">
 <svg aria-hidden="true" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18v12H3z M3 10h18 M7 15h3"></path></svg>Pay bill</a>
-<a href="#quick" style="display: flex; flex-direction: column; align-items: center; gap: 4px; padding: 6px 12px; min-width: 64px; text-decoration: none; color: #16171A; font-size: 13px">
+<a href="#quick" data-open-login style="display: flex; flex-direction: column; align-items: center; gap: 4px; padding: 6px 12px; min-width: 64px; text-decoration: none; color: #16171A; font-size: 13px">
 <svg aria-hidden="true" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"></circle><path d="M4 21c0-4 4-6 8-6s8 2 8 6"></path></svg>My Telbo</a>
 </div>
 </div>
@@ -123,7 +124,7 @@ span[style*="letter-spacing: 3px"],span[style*="letter-spacing:3px"]{display:non
 <span aria-hidden="true" class="btn-gold" style="width: 44px; height: 44px; border-radius: 50%; display: flex; align-items: center; justify-content: center"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#16171A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"></circle><path d="M4 21c0-4 4-6 8-6s8 2 8 6"></path></svg></span>
 <h2 id="quick-h" style="margin: 0; font-size: 22px; letter-spacing: -0.3px; color: #FFFFFF">Already with us? Sign in to My Telbo.</h2>
 </div>
-<a href="#quick" class="btn-gold" style="padding: 14px 28px; border-radius: 999px; text-decoration: none; font-family: Manrope, sans-serif; font-weight: 800; font-size: 16px">Sign in</a>
+<a href="#quick" data-open-login class="btn-gold" style="padding: 14px 28px; border-radius: 999px; text-decoration: none; font-family: Manrope, sans-serif; font-weight: 800; font-size: 16px">Sign in</a>
 </div>
 </div>
 </section>
@@ -166,7 +167,7 @@ span[style*="letter-spacing: 3px"],span[style*="letter-spacing:3px"]{display:non
 </div>
 <div style="display: flex; flex-wrap: wrap; gap: 12px">
 <a href="#plans" data-cat="mobile" class="btn-gold" style="padding: 16px 26px; border-radius: 14px; text-decoration: none; font-weight: 800">See Kla plans</a>
-<a href="#quick" class="glass" style="padding: 16px 26px; border-radius: 14px; color: #FFFFFF; text-decoration: none; font-weight: 700">Top up Kla</a>
+<a href="#quick" data-open-login class="glass" style="padding: 16px 26px; border-radius: 14px; color: #FFFFFF; text-decoration: none; font-weight: 700">Top up Kla</a>
 </div>
 </div>
 </div>
@@ -346,5 +347,24 @@ span[style*="letter-spacing: 3px"],span[style*="letter-spacing:3px"]{display:non
 
 
 <script src="site.js?v=8"></script>
+<div class="modal" id="login" hidden>
+  <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="login-h">
+    <button class="x" data-close aria-label="Close">×</button>
+    <img src="img/logo-footer.png" alt="Telbo · Semper serka Di'Bo" class="modal-logo">
+    <h2 id="login-h">Sign in to My Telbo</h2>
+    <p>Pay bills, top up Kla and manage your services.</p>
+    <form id="login-form">
+      <label for="u">Phone number or email</label>
+      <input id="u" type="text" value="maria@example.com" autocomplete="username">
+      <label for="pw">Password <button type="button" class="show" data-show>Show</button></label>
+      <input id="pw" type="password" value="demo-password" autocomplete="current-password">
+      <button type="submit" class="modal-submit">Sign in</button>
+    </form>
+    <div class="modal-links"><a href="#">Forgot password?</a><span>New? <a href="#">Create account</a></span></div>
+    <small class="demo-note">Demo: any details work.</small>
+  </div>
+</div>
+<div class="loader" id="loader" hidden><img src="img/logo-footer.png" alt=""><i></i><p>Bon dia! Loading My Telbo…</p></div>
+<script src="login.js?v=1"></script>
 </body>
 </html>
