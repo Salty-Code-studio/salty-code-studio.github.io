@@ -9,7 +9,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800&family=Open+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="site.css?v=5">
+<link rel="stylesheet" href="site.css?v=6">
 </head>
 <body>
 <div class="demo-bar">Website demo by <a href="https://saltycodestudio.com">Salty Code Studio</a>. Not the official Telbo site, visit <a href="https://telbo.net">telbo.net</a>.</div>
@@ -44,11 +44,14 @@
 
 <main id="top">
   <section class="hero" aria-labelledby="hero-h">
-    <picture><source media="(min-width: 761px)" srcset="img/hero-wide.jpg"><img class="hero-img" src="img/hero.jpg" alt="A smiling woman in a yellow headband checking her phone under a blue Bonaire sky"></picture>
+    <picture><source media="(min-width: 761px)" srcset="img/hero-wide.jpg?v=6"><img class="hero-img" src="img/hero.jpg" alt="A smiling woman in a yellow headband checking her phone under a blue Bonaire sky"></picture>
+    <div class="hero-mark" aria-hidden="true"><img src="img/hero-mark.svg" alt=""></div>
+    <img class="hero-cut" src="img/hero-cut.webp" alt="" aria-hidden="true">
+    <div class="hero-glow" aria-hidden="true"></div>
     <div class="hero-shade" aria-hidden="true"></div>
     <div class="wrap hero-in">
       <div class="hero-copy">
-        <h1 id="hero-h"><span class="wordmark">TELBO</span><span class="hero-sub" data-t="h1">Internet di kas Fiber Unlimited</span></h1>
+        <h1 id="hero-h"><span class="wordmark"><img src="img/telbo-word.svg" alt="TELBO"></span><span class="hero-sub" data-t="h1">Internet di kas Fiber Unlimited</span></h1>
         <p data-t="sub">100 Mbps for $45 a month. First month free, plus a free WiFi 6 extender.</p>
         <div class="btns">
           <a href="#plans-panel" class="btn btn-blue" data-t="cta1">View this deal</a>
@@ -156,6 +159,6 @@
 </div>
 <div class="loader" id="loader" hidden><span class="mark mark-blue"><img src="img/logo-footer.png" alt=""></span><i></i><p>Bon dia! Loading My Telbo…</p></div>
 
-<script src="site.js?v=5"></script>
+<script src="site.js?v=6"></script>
 </body>
 </html>

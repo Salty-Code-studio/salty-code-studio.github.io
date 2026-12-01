@@ -50,9 +50,14 @@ svg{fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-l
 /* hero */
 .hero{position:relative;overflow:hidden;color:#fff;min-height:620px;display:flex;align-items:center}
 .hero-img{position:absolute;top:0;left:0;width:100%;height:100%;object-fit:cover;object-position:50% 30%}
-.hero-shade{position:absolute;inset:0;background:linear-gradient(90deg,rgba(10,30,80,.55) 0%,rgba(10,30,80,.25) 40%,rgba(10,30,80,0) 65%)}
+.hero-shade{display:none}
+.hero-cut{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 30%}
+.hero-mark{position:absolute;left:41.7%;top:-70px;width:57%;opacity:.88}.hero-mark img{width:100%;height:auto;display:block}
+.hero-glow{position:absolute;inset:0;pointer-events:none;background:radial-gradient(760px 540px at 0% 0%,rgba(30,79,180,.95) 0%,rgba(30,79,180,.6) 40%,rgba(30,79,180,0) 75%),radial-gradient(380px 300px at 22% 8%,rgba(91,184,214,.45),transparent 70%),radial-gradient(620px 440px at 100% 100%,rgba(86,226,140,.7) 0%,rgba(120,230,160,.38) 40%,rgba(220,248,198,0) 72%),radial-gradient(360px 260px at 82% 96%,rgba(220,248,198,.6),transparent 70%)}
+.hero-copy h1,.hero-copy p,.hero-copy small{text-shadow:0 2px 16px rgba(8,30,90,.4)}
 .hero-in{position:relative;width:100%;display:flex;justify-content:space-between;align-items:center;gap:40px;padding-top:72px;padding-bottom:72px}
 .hero-copy{max-width:560px;display:flex;flex-direction:column;gap:18px}
+.wordmark img{display:block;width:400px;max-width:100%;height:auto;margin-left:-4px;filter:drop-shadow(0 6px 24px rgba(8,30,90,.35))}
 .wordmark{display:block;font-family:Manrope,sans-serif;font-weight:800;font-size:clamp(72px,10vw,132px);line-height:.9;letter-spacing:-0.02em;text-shadow:0 6px 30px rgba(0,0,0,.18)}
 .hero-sub{display:block;font-size:clamp(26px,3vw,36px);font-weight:300;margin-top:14px;letter-spacing:-0.02em}
 .hero-copy p{margin:0;font-size:18px;line-height:1.5;max-width:470px}
@@ -67,10 +72,10 @@ svg{fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-l
 .btn-dark{background:#0B0D12;color:#fff}
 .full{width:100%}
 
-.fiber-panel{width:300px;flex:none;padding:18px;border-radius:20px;background:rgba(12,28,70,.42);border:1px solid rgba(255,255,255,.35);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);box-shadow:0 30px 60px rgba(10,30,80,.25)}
+.fiber-panel{width:260px;flex:none;padding:18px;border-radius:18px;background:linear-gradient(160deg,rgba(255,255,255,.28),rgba(255,255,255,.1));border:1px solid rgba(255,255,255,.45);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);box-shadow:0 30px 60px rgba(10,30,80,.25)}
 .eyebrow{display:block;font-size:11px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;margin:0 0 10px 4px;opacity:.9}
 .tiers{display:flex;flex-direction:column;gap:8px}
-.tier{position:relative;display:flex;align-items:baseline;justify-content:space-between;width:100%;padding:12px 14px;border-radius:14px;border:1px solid rgba(255,255,255,.35);background:rgba(255,255,255,.12);color:#fff;text-align:left}
+.tier{position:relative;display:flex;align-items:baseline;justify-content:space-between;width:100%;padding:12px 14px;border-radius:12px;border:1px solid rgba(255,255,255,.2);background:rgba(8,30,90,.28);color:#fff;text-align:left}
 .tier b{font-family:Manrope,sans-serif;font-weight:300;font-size:30px;letter-spacing:-0.02em}
 .tier b small{font-size:12px;font-weight:700;margin-left:4px}
 .tier em{font-style:normal;font-weight:800;color:#F8E39A;font-size:17px}
@@ -164,7 +169,9 @@ svg{fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-l
   .hbtn{padding:4px 4px}
   .hero{min-height:0;flex-direction:column;align-items:stretch;background:linear-gradient(180deg,#1B4FB0 0%,#0E2A6E 100%)}
   .hero-img{position:relative;left:0;width:100%;height:300px;object-position:70% 18%}
-  .hero-shade{top:200px;height:100px;bottom:auto;background:linear-gradient(180deg,rgba(27,79,176,0),#1B4FB0)}
+  .hero-mark,.hero-cut,.hero-glow{display:none}
+  .wordmark img{width:240px}
+  .hero-shade{display:block;position:absolute;left:0;right:0;top:200px;height:100px;bottom:auto;background:linear-gradient(180deg,rgba(27,79,176,0),#1B4FB0)}
   .hero-in{flex-direction:column;align-items:stretch;padding-top:0;margin-top:-40px;padding-bottom:28px;gap:24px}
   .wordmark{font-size:64px}
   .fiber-panel{width:100%}
