@@ -7,158 +7,346 @@
 <title>Telbo · Semper serka Di'Bo (website demo)</title>
 <meta name="description" content="Website demo for Telbo N.V., Bonaire. Concept by Salty Code Studio, not the official Telbo site.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800&family=Open+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="site.css?v=6">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;600;700;800&amp;family=Open+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#0E0F11;font-family:'Open Sans',system-ui,-apple-system,'Segoe UI',sans-serif;color:#16171A;-webkit-font-smoothing:antialiased}
+section,header,footer,nav,p,span,a,li,label,small,strong,button,input{font-family:'Open Sans',system-ui,-apple-system,'Segoe UI',sans-serif}
+a{color:#7F5A1C}a:hover{color:#5C4013}
+.gold-text{background:linear-gradient(120deg,#F8E39A 0%,#E2B54A 45%,#B08030 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.glass{background:rgba(255,255,255,0.10);border:1px solid rgba(255,255,255,0.22);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+.btn-gold{background:linear-gradient(120deg,#F8E39A 0%,#E2B54A 50%,#C9963A 100%);color:#16171A}
+.btn-gold:hover{filter:brightness(1.05);color:#16171A}
+.dark-grad{background:radial-gradient(1200px 500px at 85% 0%,rgba(226,181,74,0.18),transparent 60%),linear-gradient(180deg,#16171A 0%,#0E0F11 100%)}
+.btn-dark{background:#16171A;color:#FFFFFF}.btn-dark:hover{background:#2B2D31;color:#FFFFFF}
+.gold-line{height:2px;background:linear-gradient(90deg,transparent,#E2B54A,transparent)}
+h1,h2{font-family:Manrope,sans-serif !important;font-weight:300 !important}
+h1 *,h2 *{font-family:inherit !important;font-weight:inherit !important}
+span[style*="letter-spacing: 3px"],span[style*="letter-spacing:3px"]{display:none !important}
+</style>
+<link rel="stylesheet" href="site.css?v=7">
 </head>
 <body>
 <div class="demo-bar">Website demo by <a href="https://saltycodestudio.com">Salty Code Studio</a>. Not the official Telbo site, visit <a href="https://telbo.net">telbo.net</a>.</div>
+<div style="width: 100%; color: #16171A; background: #FFFFFF">
 
-<div class="topband">
-  <div class="wrap topband-in">
-    <span class="status"><i></i><span data-t="status">All services running</span></span>
-    <a href="#help" class="outage" data-t="outage">Outage? 9220</a>
-    <div class="langs" role="group" aria-label="Language">
-      <button data-lang="PAP">PAP</button><button data-lang="NL">NL</button><button data-lang="EN">EN</button>
-    </div>
-  </div>
+<!-- ============ TOP BAND ============ -->
+<div style="background: linear-gradient(90deg, #163A87 0%, #1E4FB4 100%); color: #FFFFFF">
+<div style="max-width: 1240px; margin: 0 auto; padding: 8px 24px; display: flex; flex-wrap: wrap; gap: 10px 24px; align-items: center; justify-content: flex-end">
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 18px; font-size: 13px">
+<span style="display: flex; align-items: center; gap: 8px"><span aria-hidden="true" style="width: 8px; height: 8px; border-radius: 50%; background: #3DDC97; display: inline-block"></span>All services running</span>
+<a href="#help" style="color: #F8E39A; font-weight: 700">Outage? 9220</a>
+<div role="group" aria-label="Language" id="langs" style="display: flex; gap: 4px"></div>
+</div>
+</div>
 </div>
 
-<header class="site-header">
-  <div class="wrap header-in">
-    <a href="#top" class="brand" aria-label="Telbo home"><span class="mark"><img src="img/logo-footer.png" alt=""></span></a>
-    <nav class="main-nav" aria-label="Main">
-      <a href="#kla" data-t="nav1">Plans</a><a href="#phones" data-t="nav2">Discover</a><a href="#help" data-t="nav3">Support</a>
-    </nav>
-    <form class="search" role="search" aria-label="Site">
-      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>
-      <label for="q" class="sr">Search Telbo</label>
-      <input id="q" type="search" placeholder="Search plans, help, top up…">
-    </form>
-    <div class="header-actions">
-      <button class="hbtn" data-open-login><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18v12H3z M3 10h18 M7 15h3"/></svg><span data-t="pay">Pay bill</span></button>
-      <button class="hbtn" data-open-login><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-6 8-6s8 2 8 6"/></svg><span>My Telbo</span></button>
-    </div>
-  </div>
+<!-- ============ HEADER (white) ============ -->
+<header style="background: #FFFFFF; border-bottom: 1px solid #EFE7D6">
+<div style="max-width: 1240px; margin: 0 auto; padding: 14px 24px; display: flex; flex-wrap: wrap; gap: 12px 40px; align-items: center">
+<a href="#top" aria-label="Telbo home" style="display: flex; align-items: center">
+<img src="img/logo.jpg" alt="Telbo — Semper serka Di’Bo" style="height: 58px; width: auto; display: block">
+</a>
+<form role="search" aria-label="Site" style="order: 3; flex: 1 1 320px; max-width: 420px; display: flex; align-items: center; gap: 10px; padding: 0 8px 0 18px; height: 52px; border-radius: 999px; background: #F6F2E9; border: 1px solid #EAE2D0">
+<svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#5A5E68" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex: none"><circle cx="11" cy="11" r="7"></circle><path d="M20 20l-4-4"></path></svg>
+<label for="site-search" style="position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0)">Search Telbo</label>
+<input id="site-search" type="search" placeholder="Search plans, help, top up…" style="flex: 1; min-width: 0; border: none; background: transparent; font-size: 16px; color: #16171A; outline: none; height: 100%">
+<button type="submit" class="btn-dark" style="flex: none; border: none; height: 40px; padding: 0 18px; border-radius: 999px; font-weight: 700; font-size: 14px; cursor: pointer">Search</button>
+</form>
+<nav aria-label="Main" style="display: flex; flex-wrap: wrap; gap: 4px 12px; align-items: center; flex-grow: 1">
+<a href="#plans" style="padding: 10px 14px; text-decoration: none; color: #16171A; font-size: 18px">Plans</a>
+<a href="#why-h" style="padding: 10px 14px; text-decoration: none; color: #16171A; font-size: 18px">Discover</a>
+<a href="#help" style="padding: 10px 14px; text-decoration: none; color: #16171A; font-size: 18px">Support</a>
+</nav>
+<div style="display: flex; gap: 8px; align-items: center">
+<a href="#quick" style="display: flex; flex-direction: column; align-items: center; gap: 4px; padding: 6px 12px; min-width: 64px; text-decoration: none; color: #16171A; font-size: 13px">
+<svg aria-hidden="true" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18v12H3z M3 10h18 M7 15h3"></path></svg>Pay bill</a>
+<a href="#quick" style="display: flex; flex-direction: column; align-items: center; gap: 4px; padding: 6px 12px; min-width: 64px; text-decoration: none; color: #16171A; font-size: 13px">
+<svg aria-hidden="true" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"></circle><path d="M4 21c0-4 4-6 8-6s8 2 8 6"></path></svg>My Telbo</a>
+</div>
+</div>
 </header>
 
-<main id="top">
-  <section class="hero" aria-labelledby="hero-h">
-    <picture><source media="(min-width: 761px)" srcset="img/hero-wide.jpg?v=6"><img class="hero-img" src="img/hero.jpg" alt="A smiling woman in a yellow headband checking her phone under a blue Bonaire sky"></picture>
-    <div class="hero-mark" aria-hidden="true"><img src="img/hero-mark.svg" alt=""></div>
-    <img class="hero-cut" src="img/hero-cut.webp" alt="" aria-hidden="true">
-    <div class="hero-glow" aria-hidden="true"></div>
-    <div class="hero-shade" aria-hidden="true"></div>
-    <div class="wrap hero-in">
-      <div class="hero-copy">
-        <h1 id="hero-h"><span class="wordmark"><img src="img/telbo-word.svg" alt="TELBO"></span><span class="hero-sub" data-t="h1">Internet di kas Fiber Unlimited</span></h1>
-        <p data-t="sub">100 Mbps for $45 a month. First month free, plus a free WiFi 6 extender.</p>
-        <div class="btns">
-          <a href="#plans-panel" class="btn btn-blue" data-t="cta1">View this deal</a>
-          <a href="#kla" class="btn btn-white" data-t="cta2">See all plans</a>
-        </div>
-        <small data-t="terms">For new service or upgrade. Kondishonnan aplikabel.</small>
-      </div>
-      <aside class="fiber-panel" id="plans-panel" aria-label="Fiber plans">
-        <span class="eyebrow">Fiber plans</span>
-        <div class="tiers"></div>
-        <ul><li>First month free</li><li>WiFi 6 extender</li></ul>
-      </aside>
-    </div>
-  </section>
+<!-- ============ CAMPAIGN HERO (full width) ============ -->
+<section id="top" aria-labelledby="hero-h" style="position: relative; overflow: hidden; color: #FFFFFF; background: #0E0F11; min-height: 640px">
+<img src="img/hero-wide.jpg?v=7" alt="" aria-hidden="true" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 30%">
+<div aria-hidden="true" style="position: absolute; inset: 0; background: linear-gradient(90deg, rgba(14,15,17,0.8) 0%, rgba(14,15,17,0.6) 45%, rgba(14,15,17,0.1) 80%), radial-gradient(700px 400px at 78% 55%, rgba(226,181,74,0.35), transparent 70%)"></div>
+<div style="position: relative; max-width: 1240px; margin: 0 auto; padding: 96px 24px; min-height: 640px; box-sizing: border-box; display: flex; flex-wrap: wrap; gap: 48px; align-items: center; justify-content: space-between">
+<div style="flex: 1 1 560px; min-width: 0; max-width: 680px; display: flex; flex-direction: column; gap: 24px">
+<h1 id="hero-h" style="margin: 0; font-family: Manrope, sans-serif; font-size: 76px; line-height: 1.0; font-weight: 800; letter-spacing: -2px"><span data-c="h1"></span><br><span class="gold-text" data-c="h2"></span></h1>
+<p style="margin: 0; font-size: 28px; line-height: 1.35; color: #F2F0EC" data-c="sub"></p>
+<div style="display: flex; flex-wrap: wrap; gap: 16px; margin-top: 8px">
+<a href="#plans" data-cat="internet" style="padding: 18px 32px; border-radius: 999px; background: #FFFFFF; color: #16171A; text-decoration: none; font-family: Manrope, sans-serif; font-weight: 800; font-size: 18px"><span data-c="cta1"></span></a>
+<a href="#plans" style="padding: 16px 30px; border-radius: 999px; border: 2px solid #FFFFFF; color: #FFFFFF; text-decoration: none; font-family: Manrope, sans-serif; font-weight: 800; font-size: 18px"><span data-c="cta2"></span></a>
+</div>
+<span style="font-size: 14px; color: #E2DED6" data-c="terms"></span>
+</div>
+<div style="flex: 0 1 520px; min-width: 0; display: flex; flex-direction: column; gap: 16px">
+<div id="tiers" class="tiers" style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; align-items: end"></div>
+<div style="display: flex; flex-wrap: wrap; gap: 10px; justify-content: center">
+<span class="glass" style="display: flex; align-items: center; gap: 8px; padding: 10px 16px; border-radius: 999px; font-size: 14px; font-weight: 700; color: #FFFFFF; background: rgba(14,15,17,0.35)"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#F8E39A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12v9H4v-9 M2 7h20v5H2z M12 21V7"></path></svg>Prome luna gratis</span>
+<span class="glass" style="display: flex; align-items: center; gap: 8px; padding: 10px 16px; border-radius: 999px; font-size: 14px; font-weight: 700; color: #FFFFFF; background: rgba(14,15,17,0.35)"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#F8E39A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 8.5a15 15 0 0 1 20 0 M5 12a10 10 0 0 1 14 0 M8.5 15.5a5 5 0 0 1 7 0 M12 19h.01"></path></svg>WiFi 6 extender gratis</span>
+</div>
+</div>
+</div>
+</section></div>
 
-  <section class="tiles wrap" aria-label="Go straight to">
-    <a href="#kla"><svg viewBox="0 0 24 24"><path d="M8 2h8a2 2 0 0 1 2 2v16a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2z M11 18h2"/></svg><span>Kla Mobile ›</span></a>
-    <a href="#top"><svg viewBox="0 0 24 24"><path d="M2 8.5a15 15 0 0 1 20 0 M5 12a10 10 0 0 1 14 0 M8.5 15.5a5 5 0 0 1 7 0 M12 19h.01"/></svg><span>Fiber Internet ›</span></a>
-    <a href="#phones"><svg viewBox="0 0 24 24"><path d="M3 6h18v12H3z M8 21h8"/></svg><span>MiTV ›</span></a>
-    <a href="#phones"><svg viewBox="0 0 24 24"><path d="M12 2l9 5-9 5-9-5z M3 12l9 5 9-5 M3 17l9 5 9-5"/></svg><span>Bundles ›</span></a>
-    <a href="#help"><svg viewBox="0 0 24 24"><path d="M12 3a9 9 0 1 0 0 18a9 9 0 1 0 0-18z M9.5 9a2.5 2.5 0 1 1 3.5 2.3c-.6.3-1 .9-1 1.6V14 M12 17h.01"/></svg><span>Support ›</span></a>
-    <a href="#biz"><svg viewBox="0 0 24 24"><path d="M3 8h18v12H3z M8 8V5a1 1 0 0 1 1-1h6a1 1 0 0 1 1 1v3 M3 13h18"/></svg><span>Business ›</span></a>
-  </section>
 
-  <section class="wrap card-row" id="kla" aria-labelledby="kla-h">
-    <div class="card split kla">
-      <div class="split-img"><img loading="lazy" src="img/kla.jpg" alt="A young woman in a pink blazer holding her phone toward the camera"></div>
-      <div class="split-body">
-        <h2 id="kla-h">Kla Mobile.<br><span class="accent">Your island, your plan.</span></h2>
-        <p>Prepaid, postpaid or hybrid. Calls, data and Kla tips for every budget, with top-ups in seconds from My Telbo.</p>
-        <div class="kla-plans" role="radiogroup" aria-label="Kla plan type">
-          <button role="radio" data-kla="0"><strong>Prepaid</strong><span>Top up when you want</span></button>
-          <button role="radio" data-kla="1"><strong>Postpaid 120</strong><span>$46 / month</span></button>
-          <button role="radio" data-kla="2"><strong>Hybrid</strong><span>Best of both</span></button>
-        </div>
-        <div class="btns">
-          <a href="#help" class="btn btn-blue">Choose a Kla plan</a>
-          <button class="btn btn-outline" data-open-login>Top up now</button>
-        </div>
-      </div>
-    </div>
-  </section>
+<!-- ============ ENTRY TILES (light) ============ -->
+<section aria-label="Go straight to" style="background: #FFFFFF">
+<div style="max-width: 1240px; margin: 0 auto; padding: 40px 24px 64px">
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 20px">
+<a href="#plans" data-cat="mobile" class="tile" style="display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 22px; padding: 36px 16px 30px; border-radius: 28px; background: #FFFFFF; border: 1px solid #F0EBE0; box-shadow: 0 10px 30px rgba(14,15,17,0.07); text-decoration: none; color: #16171A">
+<svg aria-hidden="true" width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="#B08030" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M8 2h8a2 2 0 0 1 2 2v16a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2z M11 18h2"></path></svg>
+<span style="font-family: Manrope, sans-serif; font-weight: 700; font-size: 18px; display: flex; align-items: center; gap: 6px">Kla Mobile <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"></path></svg></span>
+</a>
+<a href="#plans" data-cat="internet" class="tile" style="display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 22px; padding: 36px 16px 30px; border-radius: 28px; background: #FFFFFF; border: 1px solid #F0EBE0; box-shadow: 0 10px 30px rgba(14,15,17,0.07); text-decoration: none; color: #16171A">
+<svg aria-hidden="true" width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="#B08030" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M2 8.5a15 15 0 0 1 20 0 M5 12a10 10 0 0 1 14 0 M8.5 15.5a5 5 0 0 1 7 0 M12 19h.01"></path></svg>
+<span style="font-family: Manrope, sans-serif; font-weight: 700; font-size: 18px; display: flex; align-items: center; gap: 6px">Fiber Internet <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"></path></svg></span>
+</a>
+<a href="#plans" data-cat="tv" class="tile" style="display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 22px; padding: 36px 16px 30px; border-radius: 28px; background: #FFFFFF; border: 1px solid #F0EBE0; box-shadow: 0 10px 30px rgba(14,15,17,0.07); text-decoration: none; color: #16171A">
+<svg aria-hidden="true" width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="#B08030" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18v12H3z M8 21h8"></path></svg>
+<span style="font-family: Manrope, sans-serif; font-weight: 700; font-size: 18px; display: flex; align-items: center; gap: 6px">MiTV <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"></path></svg></span>
+</a>
+<a href="#plans" data-cat="bundles" class="tile" style="display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 22px; padding: 36px 16px 30px; border-radius: 28px; background: #FFFFFF; border: 1px solid #F0EBE0; box-shadow: 0 10px 30px rgba(14,15,17,0.07); text-decoration: none; color: #16171A">
+<svg aria-hidden="true" width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="#B08030" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l9 5-9 5-9-5z M3 12l9 5 9-5 M3 17l9 5 9-5"></path></svg>
+<span style="font-family: Manrope, sans-serif; font-weight: 700; font-size: 18px; display: flex; align-items: center; gap: 6px">Bundles <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"></path></svg></span>
+</a>
+<a href="#help" class="tile" style="display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 22px; padding: 36px 16px 30px; border-radius: 28px; background: #FFFFFF; border: 1px solid #F0EBE0; box-shadow: 0 10px 30px rgba(14,15,17,0.07); text-decoration: none; color: #16171A">
+<svg aria-hidden="true" width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="#B08030" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a9 9 0 1 0 0 18a9 9 0 1 0 0-18z M9.5 9a2.5 2.5 0 1 1 3.5 2.3c-.6.3-1 .9-1 1.6V14 M12 17h.01"></path></svg>
+<span style="font-family: Manrope, sans-serif; font-weight: 700; font-size: 18px; display: flex; align-items: center; gap: 6px">Support <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"></path></svg></span>
+</a>
+<a href="#biz" class="tile" style="display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 22px; padding: 36px 16px 30px; border-radius: 28px; background: #FFFFFF; border: 1px solid #F0EBE0; box-shadow: 0 10px 30px rgba(14,15,17,0.07); text-decoration: none; color: #16171A">
+<svg aria-hidden="true" width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="#B08030" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8h18v12H3z M8 8V5a1 1 0 0 1 1-1h6a1 1 0 0 1 1 1v3 M3 13h18"></path></svg>
+<span style="font-family: Manrope, sans-serif; font-weight: 700; font-size: 18px; display: flex; align-items: center; gap: 6px">Business <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"></path></svg></span>
+</a>
+</div>
+<div id="quick" aria-labelledby="quick-h" style="background: radial-gradient(500px 200px at 90% 0%, rgba(91,184,214,0.35), transparent 60%), linear-gradient(120deg, #163A87 0%, #1E4FB4 65%, #2A62CC 100%); margin-top: 20px; display: flex; flex-wrap: wrap; gap: 16px 24px; align-items: center; justify-content: space-between; padding: 22px 28px; border-radius: 22px; color: #FFFFFF; box-shadow: 0 20px 40px rgba(14,15,17,0.15)">
+<div style="display: flex; align-items: center; gap: 14px">
+<span aria-hidden="true" class="btn-gold" style="width: 44px; height: 44px; border-radius: 50%; display: flex; align-items: center; justify-content: center"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#16171A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"></circle><path d="M4 21c0-4 4-6 8-6s8 2 8 6"></path></svg></span>
+<h2 id="quick-h" style="margin: 0; font-size: 22px; letter-spacing: -0.3px; color: #FFFFFF">Already with us? Sign in to My Telbo.</h2>
+</div>
+<a href="#quick" class="btn-gold" style="padding: 14px 28px; border-radius: 999px; text-decoration: none; font-family: Manrope, sans-serif; font-weight: 800; font-size: 16px">Sign in</a>
+</div>
+</div>
+</section>
 
-  <section class="wrap card-row" id="phones" aria-labelledby="phones-h">
-    <div class="card split phones">
-      <div class="split-body">
-        <h2 id="phones-h">New phones,<br><span class="accent">ready on Telbo.</span></h2>
-        <p>The latest smartphones with a Kla plan that fits. Come try them at a Telbo store.</p>
-        <div class="btns">
-          <a href="#help" class="btn btn-blue">See phones</a>
-          <a href="#help" class="btn btn-outline">Find a store</a>
-        </div>
-      </div>
-      <div class="split-img"><img loading="lazy" src="img/phones.jpg" alt="Two friends trying out a new smartphone outdoors"></div>
-    </div>
-  </section>
+<!-- ============ PLANS (light) ============ -->
+<section id="plans" aria-labelledby="plans-h" style="background: #FAF7F0">
+<div style="max-width: 1240px; margin: 0 auto; padding: 96px 24px">
+<div style="display: flex; flex-wrap: wrap; gap: 24px; justify-content: space-between; align-items: flex-end; margin-bottom: 28px">
+<div style="display: flex; flex-direction: column; gap: 10px">
+<h2 id="plans-h" style="margin: 0; font-family: Manrope, sans-serif; font-size: 48px; font-weight: 800; letter-spacing: -1.2px">Find your plan</h2>
+<p style="margin: 0; font-size: 18px; color: #4B4F58">Clear prices, no hidden charges. All prices in US$.</p>
+</div>
+<div role="tablist" aria-label="Product type" id="cats" style="display: flex; flex-wrap: wrap; gap: 6px; padding: 6px; background: #FFFFFF; border-radius: 16px; border: 1px solid #EFE7D6"></div>
+</div>
+<p id="intro" style="margin: 0 0 24px; font-size: 16px; color: #4B4F58"></p>
+<div id="plans-grid" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 22px"></div>
+<p style="margin: 24px 0 0; font-size: 15px; color: #4B4F58"><span id="footnote"></span> <a href="#help" style="font-weight: 700">Compare all plans</a> or call 715-7000.</p>
+</div>
+</section>
 
-  <section class="wrap card-row" id="biz" aria-labelledby="biz-h">
-    <div class="card split biz">
-      <div class="split-body">
-        <span class="chip">Telbo business</span>
-        <h2 id="biz-h">Bonaire’s businesses<br>run on <strong>GIGAMAX.</strong></h2>
-        <p>Reliable wireless internet up to 700 Mbps for restaurants, dive shops, hotels and offices. Unlimited, no data cap.</p>
-        <div class="biz-stats">
-          <div><b>700</b><span>Mbps</span></div>
-          <div><b>∞</b><span>No data cap</span></div>
-        </div>
-        <div class="btns">
-          <a href="#help" class="btn btn-white">Aplika aki</a>
-          <a href="#help" class="btn btn-ghost">Talk to sales</a>
-        </div>
-      </div>
-      <div class="split-img"><img loading="lazy" src="img/biz.jpg" alt="Friends having lunch by the water with a catamaran in the bay"></div>
-    </div>
-  </section>
-</main>
+<!-- ============ KLA MOBILE (dark) ============ -->
+<section aria-labelledby="kla-h" class="dark-grad" style="color: #FFFFFF">
+<div class="gold-line"></div>
+<div style="max-width: 1240px; margin: 0 auto; padding: 96px 24px; display: flex; flex-wrap: wrap; gap: 56px; align-items: center">
+<div style="flex: 1 1 380px; min-width: 0; max-width: 500px; position: relative">
+<img loading="lazy" src="img/woman.jpg" alt="A young woman talking on her phone outdoors under palm trees" style="width: 100%; height: 600px; object-fit: cover; border-radius: 28px; display: block">
+<div class="glass" style="position: absolute; left: -16px; top: 32px; border-radius: 16px; padding: 12px 16px; display: flex; align-items: center; gap: 10px">
+<span aria-hidden="true" style="width: 10px; height: 10px; border-radius: 50%; background: #3DDC97"></span>
+<span style="font-size: 14px; font-weight: 600">Kla 4G · up to 130 Mbps</span>
+</div>
+</div>
+<div style="flex: 1 1 440px; min-width: 0; display: flex; flex-direction: column; gap: 22px">
+<span style="font-size: 15px; font-weight: 700; letter-spacing: 3px; color: #E2B54A; font-family: Manrope, sans-serif; font-style: normal">KLA MOBILE</span>
+<h2 id="kla-h" style="margin: 0; font-family: Manrope, sans-serif; font-size: 52px; line-height: 1.05; font-weight: 300; letter-spacing: -1.4px">From the beach to the group chat, <span class="gold-text">in seconds.</span></h2>
+<p style="margin: 0; font-size: 18px; line-height: 1.6; color: #D9D6CF">Fast data and thousands of free minutes to other Kla numbers. Bring your own phone, or get a new smartphone included with a Smart plan.</p>
+<div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px">
+<div class="glass" style="border-radius: 18px; padding: 18px; display: flex; flex-direction: column; gap: 4px"><strong class="gold-text" style="font-family: Manrope, sans-serif; font-size: 30px">130</strong><span style="font-size: 13px; color: #D9D6CF">Mbps max data speed</span></div>
+<div class="glass" style="border-radius: 18px; padding: 18px; display: flex; flex-direction: column; gap: 4px"><strong class="gold-text" style="font-family: Manrope, sans-serif; font-size: 30px">3000</strong><span style="font-size: 13px; color: #D9D6CF">free minutes to Kla on Postpaid</span></div>
+<div class="glass" style="border-radius: 18px; padding: 18px; display: flex; flex-direction: column; gap: 4px"><strong class="gold-text" style="font-family: Manrope, sans-serif; font-size: 30px">$16</strong><span style="font-size: 13px; color: #D9D6CF">from per month, Hybrid SIM only</span></div>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 12px">
+<a href="#plans" data-cat="mobile" class="btn-gold" style="padding: 16px 26px; border-radius: 14px; text-decoration: none; font-weight: 800">See Kla plans</a>
+<a href="#quick" class="glass" style="padding: 16px 26px; border-radius: 14px; color: #FFFFFF; text-decoration: none; font-weight: 700">Top up Kla</a>
+</div>
+</div>
+</div>
+</section>
 
-<footer class="site-footer" id="help">
-  <div class="wrap footer-in">
-    <div class="f-brand"><span class="mark mark-white"><img src="img/logo-footer.png" alt="Telbo"></span><p>Kaya Libertador S. Bolivar 8<br>Kralendijk, Bonaire</p></div>
-    <div><h3>Products</h3><a href="#kla">Kla Mobile</a><a href="#top">Fiber Internet</a><a href="#phones">MiTV</a><a href="#biz">Business</a></div>
-    <div><h3>Help</h3><a href="tel:9212">Customer service 9212</a><a href="tel:9220">Outage 9220</a><a href="#help">Store locations</a><a href="https://telbonv.speedtestcustom.com/">Speed test</a></div>
-    <div><h3>Follow</h3><a href="https://www.instagram.com/telbobonaire/">@telbobonaire</a><a href="https://www.facebook.com/TELBONV">Facebook</a></div>
-  </div>
-  <div class="wrap f-legal"><span>© TELBO N.V.</span><span>Demo by Salty Code Studio · mock-up, fully customisable</span></div>
+<!-- ============ NATURE BAND / WHY TELBO (full-bleed photo) ============ -->
+<section aria-labelledby="why-h" style="position: relative; overflow: hidden; color: #FFFFFF; background: #0E0F11">
+<img loading="lazy" src="img/klein.jpg" alt="" aria-hidden="true" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover">
+<div aria-hidden="true" style="position: absolute; inset: 0; background: linear-gradient(180deg, rgba(14,15,17,0.75) 0%, rgba(14,15,17,0.25) 45%, rgba(14,15,17,0.85) 100%)"></div>
+<div style="position: relative; max-width: 1240px; margin: 0 auto; padding: 120px 24px 96px; display: flex; flex-direction: column; gap: 220px">
+<div style="display: flex; flex-direction: column; gap: 14px; max-width: 760px">
+
+<h2 id="why-h" style="margin: 0; font-family: Manrope, sans-serif; font-size: 64px; line-height: 1.02; font-weight: 800; letter-spacing: -1.8px"><span class="gold-text">Semper serka Di’Bo.</span><br>From Kralendijk to Rincon.</h2>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 16px">
+<div class="glass" style="border-radius: 20px; padding: 22px; display: flex; flex-direction: column; gap: 8px">
+<span style="font-family: Manrope, sans-serif; font-size: 18px; font-weight: 800">Fiber to your home</span>
+<span style="font-size: 14px; line-height: 1.5; color: #E8E6E1">Up to 500 Mbps, with a WiFi modem on every connection.</span>
+</div>
+<div class="glass" style="border-radius: 20px; padding: 22px; display: flex; flex-direction: column; gap: 8px">
+<span style="font-family: Manrope, sans-serif; font-size: 18px; font-weight: 800">MiTV, 130+ channels</span>
+<span style="font-size: 14px; line-height: 1.5; color: #E8E6E1">Local, regional, Dutch and Latin American favourites.</span>
+</div>
+<div class="glass" style="border-radius: 20px; padding: 22px; display: flex; flex-direction: column; gap: 8px">
+<span style="font-family: Manrope, sans-serif; font-size: 18px; font-weight: 800">Help until 19:30</span>
+<span style="font-size: 14px; line-height: 1.5; color: #E8E6E1">Help desk by phone on weekday evenings and Saturday mornings.</span>
+</div>
+<div class="glass" style="border-radius: 20px; padding: 22px; display: flex; flex-direction: column; gap: 8px">
+<span style="font-family: Manrope, sans-serif; font-size: 18px; font-weight: 800">Visit us in town</span>
+<span style="font-size: 14px; line-height: 1.5; color: #E8E6E1">Kla Store and cashier at Kaya Libertador S. Bolivar 8.</span>
+</div>
+</div>
+</div>
+</section>
+
+<!-- ============ HOME & BUNDLES (light) ============ -->
+<section id="home" aria-labelledby="home-h" style="background: #FFFFFF">
+<div style="max-width: 1240px; margin: 0 auto; padding: 96px 24px; display: flex; flex-wrap: wrap-reverse; gap: 56px; align-items: center">
+<div style="flex: 1 1 440px; min-width: 0; display: flex; flex-direction: column; gap: 20px">
+
+<h2 id="home-h" style="margin: 0; font-family: Manrope, sans-serif; font-size: 48px; line-height: 1.05; font-weight: 800; letter-spacing: -1.2px">Everything for home, <br>on one simple bill.</h2>
+<p style="margin: 0; font-size: 18px; line-height: 1.6; color: #4B4F58">Put fiber, MiTV and your home phone together in Double or Triple Play — one bill, one contact, and more time for the things that matter.</p>
+<div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px">
+<div style="border-radius: 18px; padding: 20px; background: #FAF7F0; border: 1px solid #EFE7D6; display: flex; flex-direction: column; gap: 4px">
+<span style="font-size: 13px; font-weight: 700; color: #7F5A1C">DOUBLE PLAY</span>
+<span style="font-family: Manrope, sans-serif; font-size: 28px; font-weight: 800">$114.95<span style="font-size: 14px; font-weight: 600; color: #5A5E68"> / mo</span></span>
+<span style="font-size: 13px; color: #5A5E68">Fiber 100 Mbps + MiTV</span>
+</div>
+<div style="border-radius: 18px; padding: 20px; background: #16171A; color: #FFFFFF; display: flex; flex-direction: column; gap: 4px">
+<span style="font-size: 13px; font-weight: 700; color: #E2B54A">TRIPLE PLAY</span>
+<span style="font-family: Manrope, sans-serif; font-size: 28px; font-weight: 800">$130.95<span style="font-size: 14px; font-weight: 600; color: #B9B4A8"> / mo</span></span>
+<span style="font-size: 13px; color: #D9D6CF">+ unlimited local landline calls</span>
+</div>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 12px">
+<a href="#plans" data-cat="bundles" style="padding: 16px 26px; border-radius: 14px; background: #16171A; color: #FFFFFF; text-decoration: none; font-weight: 800">Compare bundles</a>
+<a href="https://telbonv.speedtestcustom.com/" style="padding: 16px 26px; border-radius: 14px; border: 1.5px solid #16171A; color: #16171A; text-decoration: none; font-weight: 700">Test my speed</a>
+</div>
+</div>
+<div style="flex: 1 1 480px; min-width: 0; position: relative">
+<img loading="lazy" src="img/family.jpg" alt="A smiling Bonaire family on the sofa watching MiTV together, dad holding the remote" style="width: 100%; height: 520px; object-fit: cover; border-radius: 28px; display: block">
+<div style="position: absolute; left: 20px; bottom: 20px; background: #FFFFFF; border-radius: 16px; padding: 14px 18px; box-shadow: 0 20px 40px rgba(14,15,17,0.18); display: flex; align-items: center; gap: 12px">
+<span aria-hidden="true" class="btn-gold" style="width: 40px; height: 40px; border-radius: 12px; display: flex; align-items: center; justify-content: center">
+<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#16171A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18v12H3z M8 21h8"></path></svg>
+</span>
+<span style="display: flex; flex-direction: column"><strong style="font-family: Manrope, sans-serif; font-size: 15px">MiTV + Family pack</strong><span style="font-size: 13px; color: #5A5E68">Included in every bundle</span></span>
+</div>
+</div>
+</div>
+</section>
+
+<!-- ============ BUSINESS (dark) ============ -->
+<section id="biz" aria-labelledby="biz-h" style="color: #FFFFFF; background: radial-gradient(1000px 420px at 85% 0%, rgba(226,181,74,0.22), transparent 60%), radial-gradient(700px 360px at 0% 100%, rgba(91,184,214,0.30), transparent 60%), linear-gradient(135deg, #12306F 0%, #1E4FB4 100%)">
+<div class="gold-line"></div>
+<div style="max-width: 1240px; margin: 0 auto; padding: 88px 24px; display: flex; flex-wrap: wrap; gap: 32px; align-items: center; justify-content: space-between">
+<div style="flex: 1 1 560px; display: flex; flex-direction: column; gap: 14px">
+
+<h2 id="biz-h" style="margin: 0; font-family: Manrope, sans-serif; font-size: 44px; line-height: 1.08; font-weight: 800; letter-spacing: -1px">Run your business on a connection <span class="gold-text">you can count on.</span></h2>
+<p style="margin: 0; font-size: 18px; color: #D9D6CF; line-height: 1.6; max-width: 620px">New: GIGAMAX — reliable wireless business internet up to 700 Mbps, unlimited with no data cap. Plus business fiber, phone lines, Kla Mobile for your team and TaaS.</p>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 12px">
+<a href="#help" class="btn-gold" style="padding: 16px 26px; border-radius: 14px; text-decoration: none; font-weight: 800">Explore business</a>
+<a href="#help" class="glass" style="padding: 16px 26px; border-radius: 14px; color: #FFFFFF; text-decoration: none; font-weight: 700">Call 715-7027</a>
+</div>
+</div>
+</section>
+
+<!-- ============ HELP (light) ============ -->
+<section id="help" aria-labelledby="help-h" style="background: #FAF7F0">
+<div style="max-width: 1240px; margin: 0 auto; padding: 96px 24px; display: flex; flex-wrap: wrap; gap: 48px; align-items: stretch">
+<div style="flex: 1 1 360px; min-width: 0; max-width: 440px; position: relative; min-height: 520px">
+<img loading="lazy" src="img/agent.jpg" alt="A smiling customer service agent with a headset, ready to help" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 68% 30%; border-radius: 28px; display: block">
+<div class="glass" style="position: absolute; left: 18px; right: 18px; bottom: 18px; border-radius: 18px; padding: 16px 18px; color: #FFFFFF; background: rgba(14,15,17,0.45)">
+<span style="font-family: Manrope, sans-serif; font-size: 17px; font-weight: 800">Real people, ready to help · 9212</span>
+</div>
+</div>
+<div style="flex: 1 1 520px; min-width: 0; display: flex; flex-direction: column; gap: 20px">
+
+<h2 id="help-h" style="margin: 0; font-family: Manrope, sans-serif; font-size: 48px; font-weight: 800; letter-spacing: -1.2px">How can we help?</h2>
+<label for="search" style="font-size: 14px; font-weight: 700">Search our answers</label>
+<div style="display: flex; gap: 8px">
+<input id="search" type="search" placeholder="e.g. set up my modem, roaming, top up" style="flex: 1; min-width: 0; font: inherit; font-size: 16px; padding: 15px 18px; border-radius: 14px; border: 1.5px solid #DCD1BC; background: #FFFFFF">
+<button style="font: inherit; font-family: Manrope, sans-serif; font-weight: 800; padding: 0 24px; min-height: 52px; border-radius: 14px; border: none; background: #16171A; color: #FFFFFF; cursor: pointer">Search</button>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 8px">
+<a href="https://telbonv.speedtestcustom.com/" style="padding: 8px 14px; border-radius: 999px; background: #FFFFFF; border: 1px solid #EFE7D6; text-decoration: none; color: #16171A; font-size: 14px; font-weight: 600">Speed test</a>
+<a href="#help" style="padding: 8px 14px; border-radius: 999px; background: #FFFFFF; border: 1px solid #EFE7D6; text-decoration: none; color: #16171A; font-size: 14px; font-weight: 600">MiTV channel lineup</a>
+<a href="#help" style="padding: 8px 14px; border-radius: 999px; background: #FFFFFF; border: 1px solid #EFE7D6; text-decoration: none; color: #16171A; font-size: 14px; font-weight: 600">Roaming abroad</a>
+<a href="#help" style="padding: 8px 14px; border-radius: 999px; background: #FFFFFF; border: 1px solid #EFE7D6; text-decoration: none; color: #16171A; font-size: 14px; font-weight: 600">Make a complaint</a>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px; margin-top: 8px">
+<div style="background: #16171A; color: #FFFFFF; border-radius: 18px; padding: 20px; display: flex; flex-direction: column; gap: 4px">
+<span style="font-size: 13px; font-weight: 700; color: #FF9B8A">Something not working?</span>
+<span style="font-family: Manrope, sans-serif; font-size: 30px; font-weight: 800">9220</span>
+<span style="font-size: 13px; color: #D9D6CF">Report a service interruption</span>
+</div>
+<div style="background: #FFFFFF; border-radius: 18px; padding: 20px; border: 1px solid #EFE7D6; display: flex; flex-direction: column; gap: 4px">
+<span style="font-size: 13px; font-weight: 700; color: #1E4FB4">Customer service</span>
+<span style="font-family: Manrope, sans-serif; font-size: 30px; font-weight: 800">9212</span>
+<span style="font-size: 13px; color: #5A5E68">Mon–Fri 8:00–12:00, 13:30–16:00</span>
+</div>
+<div style="background: #FFFFFF; border-radius: 18px; padding: 20px; border: 1px solid #EFE7D6; display: flex; flex-direction: column; gap: 4px">
+<span style="font-size: 13px; font-weight: 700; color: #1E4FB4">Kla Mobile</span>
+<span style="font-family: Manrope, sans-serif; font-size: 30px; font-weight: 800">139</span>
+<span style="font-size: 13px; color: #5A5E68">or 715-7070 from any phone</span>
+</div>
+<div style="background: #FFFFFF; border-radius: 18px; padding: 20px; border: 1px solid #EFE7D6; display: flex; flex-direction: column; gap: 4px">
+<span style="font-size: 13px; font-weight: 700; color: #1E4FB4">Help desk</span>
+<span style="font-family: Manrope, sans-serif; font-size: 18px; font-weight: 800">helpdesk@telbo.net</span>
+<span style="font-size: 13px; color: #5A5E68">Until 19:30 weekdays · Sat 9:00–12:30</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- ============ FOOTER (dark) ============ -->
+<footer style="background: #0E0F11; color: #B9B4A8">
+<div class="gold-line"></div>
+<div style="max-width: 1240px; margin: 0 auto; padding: 64px 24px 32px; display: flex; flex-direction: column; gap: 44px">
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 32px; font-size: 15px">
+<div style="display: flex; flex-direction: column; gap: 14px">
+<img loading="lazy" src="img/logo-footer.png" alt="Telbo — Semper serka Di’Bo" style="height: 56px; width: auto; align-self: flex-start; display: block">
+<span style="line-height: 1.6">Kaya Libertador S. Bolivar 8<br>Kralendijk, Bonaire</span>
+<span>715-7000 · info@telbo.net</span>
+</div>
+<div style="display: flex; flex-direction: column; gap: 10px">
+<span style="color: #E2B54A; font-family: Manrope, sans-serif; font-weight: 800">For you</span>
+<a href="#plans" style="color: #B9B4A8; text-decoration: none">Kla Mobile</a>
+<a href="#plans" style="color: #B9B4A8; text-decoration: none">Internet</a>
+<a href="#plans" style="color: #B9B4A8; text-decoration: none">MiTV</a>
+<a href="#home" style="color: #B9B4A8; text-decoration: none">Home phone</a>
+<a href="#plans" style="color: #B9B4A8; text-decoration: none">Bundles</a>
+</div>
+<div style="display: flex; flex-direction: column; gap: 10px">
+<span style="color: #E2B54A; font-family: Manrope, sans-serif; font-weight: 800">Help</span>
+<a href="#help" style="color: #B9B4A8; text-decoration: none">Support &amp; FAQ</a>
+<a href="https://telbonv.speedtestcustom.com/" style="color: #B9B4A8; text-decoration: none">Speed test</a>
+<a href="#help" style="color: #B9B4A8; text-decoration: none">Roaming</a>
+<a href="#help" style="color: #B9B4A8; text-decoration: none">Complaints</a>
+</div>
+<div style="display: flex; flex-direction: column; gap: 10px">
+<span style="color: #E2B54A; font-family: Manrope, sans-serif; font-weight: 800">Telbo</span>
+<a href="#top" style="color: #B9B4A8; text-decoration: none">About us</a>
+<a href="#top" style="color: #B9B4A8; text-decoration: none">News</a>
+<a href="#top" style="color: #B9B4A8; text-decoration: none">Careers</a>
+<a href="#top" style="color: #B9B4A8; text-decoration: none">Sponsoring</a>
+<a href="https://www.facebook.com/TELBONV" style="color: #B9B4A8; text-decoration: none">Facebook</a>
+</div>
+</div>
+<div style="border-top: 1px solid #26282D; padding-top: 20px; display: flex; flex-wrap: wrap; gap: 16px; justify-content: space-between; font-size: 13px">
+<span>© TELBO N.V. · Photos: Unsplash (Steve Phillips, Stephan van de Schootbrugge, Jesse van Vliet, Yara Kinds and others)</span>
+<span>Privacy · Terms · Cookies</span>
+</div>
+</div>
 </footer>
 
-<!-- Sign in -->
-<div class="modal" id="login" hidden>
-  <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="login-h">
-    <button class="x" data-close aria-label="Close">×</button>
-    <img src="img/logo-footer.png" alt="Telbo · Semper serka Di'Bo" class="modal-logo">
-    <h2 id="login-h">Sign in to My Telbo</h2>
-    <p>Pay bills, top up Kla and manage your services.</p>
-    <form id="login-form">
-      <label for="u">Phone number or email</label>
-      <input id="u" type="text" value="maria@example.com" autocomplete="username">
-      <label for="pw">Password <button type="button" class="show" data-show>Show</button></label>
-      <input id="pw" type="password" value="demo-password" autocomplete="current-password">
-      <button type="submit" class="btn btn-dark full">Sign in</button>
-    </form>
-    <div class="modal-links"><a href="#">Forgot password?</a><span>New? <a href="#">Create account</a></span></div>
-    <small class="demo-note">Demo: any details work.</small>
-  </div>
-</div>
-<div class="loader" id="loader" hidden><span class="mark mark-blue"><img src="img/logo-footer.png" alt=""></span><i></i><p>Bon dia! Loading My Telbo…</p></div>
 
-<script src="site.js?v=6"></script>
+<script src="site.js?v=7"></script>
 </body>
 </html>
