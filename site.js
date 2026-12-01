@@ -68,13 +68,7 @@
   function renderTiers() {
     $('#tiers').innerHTML = [['100', '$45'], ['250', '$50'], ['500', '$55']].map(([speed, price]) => {
       const on = speed === state.tier;
-      return `<button data-tier="${speed}" aria-pressed="${on}" class="glass" style="font: inherit; cursor: pointer; display: flex; flex-direction: column; align-items: center; gap: 10px; padding: ${on ? '30px 12px 26px' : '22px 12px 20px'}; border-radius: 26px; border: 1px solid ${on ? '#E2B54A' : 'rgba(255,255,255,0.18)'}; background: ${on ? 'rgba(226,181,74,0.20)' : 'rgba(14,15,17,0.40)'}; color: #FFFFFF; box-shadow: ${on ? '0 30px 60px rgba(0,0,0,0.45), 0 0 0 1px rgba(248,227,154,0.4) inset' : '0 20px 40px rgba(0,0,0,0.3)'}">
-<svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#F8E39A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="${WIFI}"></path></svg>
-<span style="font-family: Manrope, sans-serif; font-size: 56px; font-weight: 300; line-height: 0.95; letter-spacing: -2px">${speed}</span>
-<span style="font-size: 12px; font-weight: 700; letter-spacing: 2px; color: #E2DED6">MBPS</span>
-<span aria-hidden="true" style="width: 40px; height: 2px; background: linear-gradient(90deg, transparent, #E2B54A, transparent)"></span>
-<span style="display: flex; flex-direction: column; align-items: center; line-height: 1.1"><span class="gold-text" style="font-family: Manrope, sans-serif; font-size: 30px; font-weight: 800">${price}</span><span style="font-size: 12px; color: #E2DED6">per month</span></span>
-</button>`;
+      return `<button data-tier="${speed}" aria-pressed="${on}" class="fp-tier">${speed === '250' ? '<span class="fp-tag">Most chosen</span>' : ''}<b>${speed}<small>Mbps</small></b><em>${price}<small>/mo</small></em></button>`;
     }).join('');
   }
 

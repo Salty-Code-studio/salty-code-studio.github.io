@@ -30,3 +30,18 @@ body{background:#FFFFFF;overflow-x:hidden}
   header a[href="#quick"] svg{width:22px;height:22px}
   body > div:nth-of-type(2) > div:first-child > div{justify-content:space-between!important;padding:6px 16px!important}
 }
+
+.fiber-panel{width:300px;flex:none;padding:18px;border-radius:20px;background:rgba(12,28,70,.42);border:1px solid rgba(255,255,255,.35);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);box-shadow:0 30px 60px rgba(10,30,80,.25);color:#fff;font-family:'Open Sans',sans-serif}
+.fp-eyebrow{display:block;font-size:11px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;margin:0 0 10px 4px;opacity:.9}
+.fp-tiers{display:flex;flex-direction:column;gap:8px}
+.fp-tier{font:inherit;cursor:pointer;position:relative;display:flex;align-items:baseline;justify-content:space-between;width:100%;padding:12px 14px;border-radius:14px;border:1px solid rgba(255,255,255,.35);background:rgba(255,255,255,.12);color:#fff;text-align:left}
+.fp-tier b{font-family:Manrope,sans-serif;font-weight:300;font-size:30px;letter-spacing:-0.02em}
+.fp-tier b small{font-size:12px;font-weight:700;margin-left:4px}
+.fp-tier em{font-style:normal;font-weight:800;color:#F8E39A;font-size:17px}
+.fp-tier em small{font-weight:600;font-size:11px;color:#fff;opacity:.8}
+.fp-tier[aria-pressed="true"]{background:#fff;color:#1E4FB4;border-color:#fff}
+.fp-tier[aria-pressed="true"] em,.fp-tier[aria-pressed="true"] em small{color:#1E4FB4}
+.fp-tag{position:absolute;right:10px;top:-9px;background:#1E4FB4;color:#fff;font-size:10px;font-weight:800;letter-spacing:.08em;padding:3px 8px;border-radius:6px;text-transform:uppercase}
+.fp-perks{list-style:none;margin:12px 0 0;padding:0 4px;font-size:13px;display:flex;flex-direction:column;gap:4px}
+.fp-perks li::before{content:"\2713  ";font-weight:800}
+@media (max-width:760px){.fiber-panel{width:100%}}
