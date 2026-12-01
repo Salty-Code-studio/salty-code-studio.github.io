@@ -1,5 +1,6 @@
 (() => {
-  const state = { cat: 'internet', lang: 'EN', tier: '250' };
+  const pageCat = document.body.dataset.cat;
+  const state = { cat: pageCat || 'internet', lang: 'EN', tier: '250' };
   const $ = (s) => document.querySelector(s);
   const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;');
 
@@ -66,6 +67,7 @@
   }
 
   function renderTiers() {
+    if (!$('#tiers')) return;
     $('#tiers').innerHTML = [['100', '$45'], ['250', '$50'], ['500', '$55']].map(([speed, price]) => {
       const on = speed === state.tier;
       return `<button data-tier="${speed}" aria-pressed="${on}" class="fp-tier">${speed === '250' ? '<span class="fp-tag">Most chosen</span>' : ''}<b>${speed}<small>Mbps</small></b><em>${price}<small>/mo</small></em></button>`;
@@ -73,6 +75,8 @@
   }
 
   function renderPlans() {
+    if (!$('#plans-grid')) return;
+    if (pageCat) { $('#cats').hidden = true; }
     $('#cats').innerHTML = cats.map(([id, label]) => {
       const on = id === state.cat;
       return `<button role="tab" data-cat="${id}" aria-selected="${on}" style="font: inherit; font-family: Manrope, sans-serif; font-weight: 700; font-size: 15px; padding: 12px 20px; min-height: 44px; border: none; border-radius: 11px; cursor: pointer; background: ${on ? '#16171A' : 'transparent'}; color: ${on ? '#FFFFFF' : '#16171A'}">${label}</button>`;
@@ -104,7 +108,7 @@ ${k ? '<span class="btn-gold" style="font-size: 12px; font-weight: 800; padding:
 <ul style="margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 10px; flex-grow: 1">
 ${p.features.map((f) => `<li style="display: flex; gap: 10px; align-items: flex-start; font-size: 15px; line-height: 1.4"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="${tick}" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="flex: none; margin-top: 1px"><path d="M5 12l5 5 9-10"></path></svg><span>${esc(f)}</span></li>`).join('')}
 </ul>
-<a href="#help" class="${k ? 'btn-gold' : 'btn-dark'}" style="text-align: center; padding: 14px 18px; border-radius: 12px; font-weight: 800; font-size: 16px; text-decoration: none">Choose ${esc(p.name)}</a>
+<a href="support.html" class="${k ? 'btn-gold' : 'btn-dark'}" style="text-align: center; padding: 14px 18px; border-radius: 12px; font-weight: 800; font-size: 16px; text-decoration: none">Choose ${esc(p.name)}</a>
 </article>`;
     }).join('');
   }
@@ -117,7 +121,7 @@ ${p.features.map((f) => `<li style="display: flex; gap: 10px; align-items: flex-
     const c = e.target.closest('[data-cat]');
     if (c && c.dataset.cat) { state.cat = c.dataset.cat; renderPlans(); }
   });
-  document.querySelectorAll('form[role="search"]').forEach((f) => f.addEventListener('submit', (e) => { e.preventDefault(); location.hash = '#help'; }));
+  document.querySelectorAll('form[role="search"]').forEach((f) => f.addEventListener('submit', (e) => { e.preventDefault(); location.href = 'support.html'; }));
 
   renderLangs(); renderTiers(); renderPlans();
 })();

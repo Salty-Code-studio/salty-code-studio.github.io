@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>MiTV · Telbo (website demo)</title>
+<meta name="description" content="Website demo for Telbo N.V., Bonaire. Concept by Salty Code Studio, not the official Telbo site.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;600;700;800&amp;family=Open+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#0E0F11;font-family:'Open Sans',system-ui,-apple-system,'Segoe UI',sans-serif;color:#16171A;-webkit-font-smoothing:antialiased}
+section,header,footer,nav,p,span,a,li,label,small,strong,button,input{font-family:'Open Sans',system-ui,-apple-system,'Segoe UI',sans-serif}
+a{color:#7F5A1C}a:hover{color:#5C4013}
+.gold-text{background:linear-gradient(120deg,#F8E39A 0%,#E2B54A 45%,#B08030 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.glass{background:rgba(255,255,255,0.10);border:1px solid rgba(255,255,255,0.22);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+.btn-gold{background:linear-gradient(120deg,#F8E39A 0%,#E2B54A 50%,#C9963A 100%);color:#16171A}
+.btn-gold:hover{filter:brightness(1.05);color:#16171A}
+.dark-grad{background:radial-gradient(1200px 500px at 85% 0%,rgba(226,181,74,0.18),transparent 60%),linear-gradient(180deg,#16171A 0%,#0E0F11 100%)}
+.btn-dark{background:#16171A;color:#FFFFFF}.btn-dark:hover{background:#2B2D31;color:#FFFFFF}
+.gold-line{height:2px;background:linear-gradient(90deg,transparent,#E2B54A,transparent)}
+h1,h2{font-family:Manrope,sans-serif !important;font-weight:300 !important}
+h1 *,h2 *{font-family:inherit !important;font-weight:inherit !important}
+span[style*="letter-spacing: 3px"],span[style*="letter-spacing:3px"]{display:none !important}
+</style>
+<link rel="stylesheet" href="site.css?v=15">
+<link rel="stylesheet" href="login.css?v=1">
+</head>
+<body data-cat="tv">
+<div class="demo-bar">Website demo by <a href="https://saltycodestudio.com">Salty Code Studio</a>. Not the official Telbo site, visit <a href="https://telbo.net">telbo.net</a>.</div>
+<div style="width: 100%; color: #16171A; background: #FFFFFF">
+
+<!-- ============ TOP BAND ============ -->
+<div style="background: linear-gradient(90deg, #163A87 0%, #1E4FB4 100%); color: #FFFFFF">
+<div style="max-width: 1240px; margin: 0 auto; padding: 8px 24px; display: flex; flex-wrap: wrap; gap: 10px 24px; align-items: center; justify-content: flex-end">
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 18px; font-size: 13px">
+<span style="display: flex; align-items: center; gap: 8px"><span aria-hidden="true" style="width: 8px; height: 8px; border-radius: 50%; background: #3DDC97; display: inline-block"></span>All services running</span>
+<a href="support.html" style="color: #F8E39A; font-weight: 700">Outage? 9220</a>
+<div role="group" aria-label="Language" id="langs" style="display: flex; gap: 4px"></div>
+</div>
+</div>
+</div>
+
+<!-- ============ HEADER (white) ============ -->
+<header style="background: #FFFFFF; border-bottom: 1px solid #EFE7D6">
+<div style="max-width: 1240px; margin: 0 auto; padding: 14px 24px; display: flex; flex-wrap: wrap; gap: 12px 24px; align-items: center">
+<a href="index.html" aria-label="Telbo home" style="display: flex; align-items: center">
+<img src="img/logo.jpg" alt="Telbo · Semper serka Di’Bo" style="height: 58px; width: auto; display: block">
+</a>
+<form role="search" aria-label="Site" style="order: 3; flex: 0 1 220px; max-width: 220px; display: flex; align-items: center; gap: 8px; padding: 0 5px 0 14px; height: 40px; border-radius: 999px; background: #F6F2E9; border: 1px solid #EAE2D0">
+<svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#5A5E68" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex: none"><circle cx="11" cy="11" r="7"></circle><path d="M20 20l-4-4"></path></svg>
+<label for="site-search" style="position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0)">Search Telbo</label>
+<input id="site-search" type="search" placeholder="Search Telbo…" style="flex: 1; min-width: 0; border: none; background: transparent; font-size: 14px; color: #16171A; outline: none; height: 100%">
+<button type="submit" class="btn-dark" style="flex: none; border: none; height: 30px; padding: 0 12px; border-radius: 999px; font-weight: 700; font-size: 12px; cursor: pointer">Search</button>
+</form>
+<nav id="main-nav" aria-label="Main" style="display: flex; flex-wrap: wrap; gap: 4px 2px; align-items: center; flex-grow: 1">
+<a href="mobile.html" style="padding: 10px 12px; text-decoration: none; color: #16171A; font-size: 16px">Kla Mobile</a>
+<a href="internet.html" style="padding: 10px 12px; text-decoration: none; color: #16171A; font-size: 16px">Internet</a>
+<a href="tv.html" class="on" aria-current="page" style="padding: 10px 12px; text-decoration: none; color: #16171A; font-size: 16px">MiTV</a>
+<a href="bundles.html" style="padding: 10px 12px; text-decoration: none; color: #16171A; font-size: 16px">Bundles</a>
+<a href="business.html" style="padding: 10px 12px; text-decoration: none; color: #16171A; font-size: 16px">Business</a>
+<a href="support.html" style="padding: 10px 12px; text-decoration: none; color: #16171A; font-size: 16px">Support</a>
+</nav>
+<div style="display: flex; gap: 8px; align-items: center">
+<a href="#quick" data-open-login style="display: flex; flex-direction: column; align-items: center; gap: 4px; padding: 6px 12px; min-width: 64px; text-decoration: none; color: #16171A; font-size: 13px">
+<svg aria-hidden="true" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18v12H3z M3 10h18 M7 15h3"></path></svg>Pay bill</a>
+<a href="#quick" data-open-login style="display: flex; flex-direction: column; align-items: center; gap: 4px; padding: 6px 12px; min-width: 64px; text-decoration: none; color: #16171A; font-size: 13px">
+<svg aria-hidden="true" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"></circle><path d="M4 21c0-4 4-6 8-6s8 2 8 6"></path></svg>My Telbo</a>
+<button type="button" class="menu-btn" aria-label="Menu" aria-expanded="false" aria-controls="main-nav"><span></span><span></span><span></span></button>
+</div>
+</div>
+</header>
+</div><section class="page-hero" aria-labelledby="page-h">
+<img src="img/family.jpg" alt="" aria-hidden="true" style="object-position: 50% 35%">
+<div class="page-hero-shade" aria-hidden="true"></div>
+<div class="page-hero-in">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Home</a><span aria-hidden="true">›</span><span>MiTV</span></nav>
+<h1 id="page-h">130+ channels, <span class="gold-text">local to Latin.</span></h1>
+<p>Local, regional, Dutch and Latin American favourites. Add the packs you love.</p>
+</div>
+</section>
+<!-- ============ PLANS (light) ============ -->
+<section id="plans" aria-labelledby="plans-h" style="background: #FAF7F0">
+<div style="max-width: 1240px; margin: 0 auto; padding: 96px 24px">
+<div style="display: flex; flex-wrap: wrap; gap: 24px; justify-content: space-between; align-items: flex-end; margin-bottom: 28px">
+<div style="display: flex; flex-direction: column; gap: 10px">
+<h2 id="plans-h" style="margin: 0; font-family: Manrope, sans-serif; font-size: 48px; font-weight: 800; letter-spacing: -1.2px">Find your plan</h2>
+<p style="margin: 0; font-size: 18px; color: #4B4F58">Clear prices, no hidden charges. All prices in US$.</p>
+</div>
+<div role="tablist" aria-label="Product type" id="cats" style="display: flex; flex-wrap: wrap; gap: 6px; padding: 6px; background: #FFFFFF; border-radius: 16px; border: 1px solid #EFE7D6"></div>
+</div>
+<p id="intro" style="margin: 0 0 24px; font-size: 16px; color: #4B4F58"></p>
+<div id="plans-grid" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 22px"></div>
+<p style="margin: 24px 0 0; font-size: 15px; color: #4B4F58"><span id="footnote"></span> <a href="support.html" style="font-weight: 700">Compare all plans</a> or call 715-7000.</p>
+</div>
+</section>
+<!-- ============ HOME & BUNDLES (light) ============ -->
+<section id="home" aria-labelledby="home-h" style="background: #FFFFFF">
+<div style="max-width: 1240px; margin: 0 auto; padding: 96px 24px; display: flex; flex-wrap: wrap-reverse; gap: 56px; align-items: center">
+<div style="flex: 1 1 440px; min-width: 0; display: flex; flex-direction: column; gap: 20px">
+
+<h2 id="home-h" style="margin: 0; font-family: Manrope, sans-serif; font-size: 48px; line-height: 1.05; font-weight: 800; letter-spacing: -1.2px">Everything for home, <br>on one simple bill.</h2>
+<p style="margin: 0; font-size: 18px; line-height: 1.6; color: #4B4F58">Put fiber, MiTV and your home phone together in Double or Triple Play. One bill, one contact, and more time for the things that matter.</p>
+<div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px">
+<div style="border-radius: 18px; padding: 20px; background: #FAF7F0; border: 1px solid #EFE7D6; display: flex; flex-direction: column; gap: 4px">
+<span style="font-size: 13px; font-weight: 700; color: #7F5A1C">DOUBLE PLAY</span>
+<span style="font-family: Manrope, sans-serif; font-size: 28px; font-weight: 800">$114.95<span style="font-size: 14px; font-weight: 600; color: #5A5E68"> / mo</span></span>
+<span style="font-size: 13px; color: #5A5E68">Fiber 100 Mbps + MiTV</span>
+</div>
+<div style="border-radius: 18px; padding: 20px; background: #16171A; color: #FFFFFF; display: flex; flex-direction: column; gap: 4px">
+<span style="font-size: 13px; font-weight: 700; color: #E2B54A">TRIPLE PLAY</span>
+<span style="font-family: Manrope, sans-serif; font-size: 28px; font-weight: 800">$130.95<span style="font-size: 14px; font-weight: 600; color: #B9B4A8"> / mo</span></span>
+<span style="font-size: 13px; color: #D9D6CF">+ unlimited local landline calls</span>
+</div>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 12px">
+<a href="bundles.html#plans" style="padding: 16px 26px; border-radius: 14px; background: #16171A; color: #FFFFFF; text-decoration: none; font-weight: 800">Compare bundles</a>
+<a href="https://telbonv.speedtestcustom.com/" style="padding: 16px 26px; border-radius: 14px; border: 1.5px solid #16171A; color: #16171A; text-decoration: none; font-weight: 700">Test my speed</a>
+</div>
+</div>
+<div style="flex: 1 1 480px; min-width: 0; position: relative">
+<img loading="lazy" src="img/family.jpg" alt="A smiling Bonaire family on the sofa watching MiTV together, dad holding the remote" style="width: 100%; height: 520px; object-fit: cover; border-radius: 28px; display: block">
+<div style="position: absolute; left: 20px; bottom: 20px; background: #FFFFFF; border-radius: 16px; padding: 14px 18px; box-shadow: 0 20px 40px rgba(14,15,17,0.18); display: flex; align-items: center; gap: 12px">
+<span aria-hidden="true" class="btn-gold" style="width: 40px; height: 40px; border-radius: 12px; display: flex; align-items: center; justify-content: center">
+<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#16171A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18v12H3z M8 21h8"></path></svg>
+</span>
+<span style="display: flex; flex-direction: column"><strong style="font-family: Manrope, sans-serif; font-size: 15px">MiTV + Family pack</strong><span style="font-size: 13px; color: #5A5E68">Included in every bundle</span></span>
+</div>
+</div>
+</div>
+</section>
+<!-- ============ FOOTER (dark) ============ -->
+<footer style="background: #0E0F11; color: #B9B4A8">
+<div class="gold-line"></div>
+<div style="max-width: 1240px; margin: 0 auto; padding: 64px 24px 32px; display: flex; flex-direction: column; gap: 44px">
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 32px; font-size: 15px">
+<div style="display: flex; flex-direction: column; gap: 14px">
+<img loading="lazy" src="img/logo-footer.png" alt="Telbo · Semper serka Di’Bo" style="height: 56px; width: auto; align-self: flex-start; display: block">
+<span style="line-height: 1.6">Kaya Libertador S. Bolivar 8<br>Kralendijk, Bonaire</span>
+<span>715-7000 · info@telbo.net</span>
+</div>
+<div style="display: flex; flex-direction: column; gap: 10px">
+<span style="color: #E2B54A; font-family: Manrope, sans-serif; font-weight: 800">For you</span>
+<a href="mobile.html" style="color: #B9B4A8; text-decoration: none">Kla Mobile</a>
+<a href="internet.html" style="color: #B9B4A8; text-decoration: none">Internet</a>
+<a href="tv.html" style="color: #B9B4A8; text-decoration: none">MiTV</a>
+<a href="bundles.html" style="color: #B9B4A8; text-decoration: none">Home phone</a>
+<a href="bundles.html" style="color: #B9B4A8; text-decoration: none">Bundles</a>
+</div>
+<div style="display: flex; flex-direction: column; gap: 10px">
+<span style="color: #E2B54A; font-family: Manrope, sans-serif; font-weight: 800">Help</span>
+<a href="support.html" style="color: #B9B4A8; text-decoration: none">Support &amp; FAQ</a>
+<a href="https://telbonv.speedtestcustom.com/" style="color: #B9B4A8; text-decoration: none">Speed test</a>
+<a href="support.html" style="color: #B9B4A8; text-decoration: none">Roaming</a>
+<a href="support.html" style="color: #B9B4A8; text-decoration: none">Complaints</a>
+</div>
+<div style="display: flex; flex-direction: column; gap: 10px">
+<span style="color: #E2B54A; font-family: Manrope, sans-serif; font-weight: 800">Telbo</span>
+<a href="about.html" style="color: #B9B4A8; text-decoration: none">About us</a>
+<a href="about.html" style="color: #B9B4A8; text-decoration: none">News</a>
+<a href="about.html" style="color: #B9B4A8; text-decoration: none">Careers</a>
+<a href="about.html" style="color: #B9B4A8; text-decoration: none">Sponsoring</a>
+<a href="https://www.facebook.com/TELBONV" style="color: #B9B4A8; text-decoration: none">Facebook</a>
+</div>
+</div>
+<div style="border-top: 1px solid #26282D; padding-top: 20px; display: flex; flex-wrap: wrap; gap: 16px; justify-content: space-between; font-size: 13px">
+<span>© TELBO N.V. · Photos: Unsplash (Steve Phillips, Stephan van de Schootbrugge, Jesse van Vliet, Yara Kinds and others)</span>
+<span>Privacy · Terms · Cookies</span>
+</div>
+</div>
+</footer>
+
+
+<script src="site.js?v=9"></script>
+<div class="modal" id="login" hidden>
+  <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="login-h">
+    <button class="x" data-close aria-label="Close">×</button>
+    <img src="img/logo-footer.png" alt="Telbo · Semper serka Di'Bo" class="modal-logo">
+    <h2 id="login-h">Sign in to My Telbo</h2>
+    <p>Pay bills, top up Kla and manage your services.</p>
+    <form id="login-form">
+      <label for="u">Phone number or email</label>
+      <input id="u" type="text" value="maria@example.com" autocomplete="username">
+      <label for="pw">Password <button type="button" class="show" data-show>Show</button></label>
+      <input id="pw" type="password" value="demo-password" autocomplete="current-password">
+      <button type="submit" class="modal-submit">Sign in</button>
+    </form>
+    <div class="modal-links"><a href="#">Forgot password?</a><span>New? <a href="#">Create account</a></span></div>
+    <small class="demo-note">Demo: any details work.</small>
+  </div>
+</div>
+<div class="loader" id="loader" hidden><img src="img/logo-footer.png" alt=""><i></i><p>Bon dia! Loading My Telbo…</p></div>
+<script src="login.js?v=2"></script>
+</body>
+</html>
