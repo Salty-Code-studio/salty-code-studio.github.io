@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>My Telbo (demo)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800&family=Open+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="site.css?v=4">
+<link rel="stylesheet" href="portal.css?v=4">
+</head>
+<body class="portal">
+<div class="demo-bar">My Telbo demo by <a href="https://saltycodestudio.com">Salty Code Studio</a>. Sample account, no real data.</div>
+<div class="app">
+  <aside class="side">
+    <a href="index.html" class="side-logo" data-logout><img src="img/logo-footer.png" alt="Telbo · Semper serka Di'Bo"></a>
+    <nav aria-label="My Telbo">
+      <a href="#overview" data-view="overview"><svg viewBox="0 0 24 24"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg>Overview</a>
+      <a href="#bills" data-view="bills"><svg viewBox="0 0 24 24"><path d="M3 6h18v12H3z M3 10h18 M7 15h3"/></svg>Bills &amp; payments</a>
+      <a href="#kla" data-view="kla"><svg viewBox="0 0 24 24"><path d="M8 2h8a2 2 0 0 1 2 2v16a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2z M11 18h2"/></svg>Kla Mobile</a>
+      <a href="#internet" data-view="internet"><svg viewBox="0 0 24 24"><path d="M2 8.5a15 15 0 0 1 20 0 M5 12a10 10 0 0 1 14 0 M8.5 15.5a5 5 0 0 1 7 0 M12 19h.01"/></svg>Internet</a>
+      <a href="#mitv" data-view="mitv"><svg viewBox="0 0 24 24"><path d="M3 6h18v12H3z M8 21h8"/></svg>MiTV</a>
+      <a href="#support" data-view="support"><svg viewBox="0 0 24 24"><path d="M12 3a9 9 0 1 0 0 18a9 9 0 1 0 0-18z M9.5 9a2.5 2.5 0 1 1 3.5 2.3c-.6.3-1 .9-1 1.6V14 M12 17h.01"/></svg>Support</a>
+    </nav>
+    <div class="help-card"><b>Need help?</b><span>Customer service</span><strong>9212</strong><span>Outage? <em>9220</em></span></div>
+    <a href="index.html" class="signout" data-logout>Sign out</a>
+  </aside>
+
+  <main class="main">
+    <div class="topbar">
+      <div><h1 id="view-title">Bon dia, Maria</h1><p id="view-sub">Here’s everything on your account today.</p></div>
+      <div class="topbar-r">
+        <label class="psearch"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg><span class="sr">Search</span><input type="search" placeholder="Search help or services…"></label>
+        <span class="avatar">MR</span>
+      </div>
+    </div>
+
+    <!-- OVERVIEW -->
+    <section data-panel="overview">
+      <div class="ok-bar"><i></i>All Telbo services are running normally in your area.</div>
+      <div class="grid3">
+        <div class="pcard bill">
+          <div class="pc-head"><span>Next bill</span><em class="pill">Due Dec 1</em></div>
+          <div class="big gold">$141.00</div>
+          <small>Fiber Super $94.95 · Kla Postpaid 120 $46.00</small>
+          <div class="row">
+            <button class="btn btn-dark sm" data-pay>Pay now</button>
+            <a href="#bills" class="btn btn-line sm">View bill</a>
+            <label class="toggle"><input type="checkbox" data-autopay><i></i>Autopay</label>
+          </div>
+        </div>
+        <div class="pcard">
+          <div class="pc-head"><span>Kla Mobile data</span><em class="pill gold-pill">Renews in 11 days</em></div>
+          <div class="ring-row">
+            <div class="ring"><svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="42" class="r-bg"/><circle cx="50" cy="50" r="42" class="r-fg" pathLength="100" stroke-dasharray="64 100"/></svg><div><b>13.4</b><small>of 21 GB left</small></div></div>
+            <div class="ring-side"><span>3000 min to Kla<br>1000 SMS on-net</span><button class="btn btn-blue sm" data-topup>Top up</button></div>
+          </div>
+        </div>
+        <div class="pcard">
+          <div class="pc-head"><span>Home fiber</span><em class="pill green">Online</em></div>
+          <div class="big">250 <small class="unit">Mbps</small></div>
+          <small id="speed-note">Fiber Super · last test 243 Mbps</small>
+          <div class="speedbar"><i id="speedbar"></i></div>
+          <button class="btn btn-line sm" data-speed>Run speed test</button>
+        </div>
+      </div>
+      <div class="promo">
+        <div><span>Cyber Month · just for you</span><p>Upgrade to <b>500 Mbps</b> fiber, first month free</p></div>
+        <button class="btn btn-gold sm" data-toast="Upgrade request sent. We’ll call you within one working day.">See upgrade</button>
+      </div>
+      <div class="grid2">
+        <div class="pcard list">
+          <div class="pc-head"><span>My services</span><a href="#internet">Manage all →</a></div>
+          <div class="li"><span>Fiber Super</span><b>$94.95</b></div>
+          <div class="li"><span>Kla Postpaid 120 Plan</span><b>$46.00</b></div>
+          <div class="li"><span>MiTV Basic + Family pack</span><b class="muted">incl.</b></div>
+        </div>
+        <div class="pcard list">
+          <div class="pc-head"><span>Recent payments</span><a href="#bills">All →</a></div>
+          <div class="li"><span>Nov 1 · Monthly bill</span><b>$141.00</b></div>
+          <div class="li"><span>Oct 18 · Kla top-up</span><b>$10.00</b></div>
+          <div class="li"><span>Oct 1 · Monthly bill</span><b>$141.00</b></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- BILLS -->
+    <section data-panel="bills" hidden>
+      <div class="grid3">
+        <div class="pcard"><div class="pc-head"><span>Balance</span></div><div class="big" id="balance">$0.00</div><em class="pill green" style="align-self:flex-start">All paid up</em></div>
+        <div class="pcard bill"><div class="pc-head"><span>Next bill</span></div><div class="big gold">$141.00</div><small id="next-note">Due Dec 1 · paid by autopay</small></div>
+        <button class="pcard autopay-card" data-open-autopay><div class="pc-head"><span>Autopay</span></div><div class="ap-state"><span class="dot-toggle" id="ap-dot"></span><b id="ap-label">On</b></div><small>Card ending •• 4821 · tap to change</small></button>
+      </div>
+      <div class="grid2 bills-grid">
+        <div class="pcard">
+          <div class="pc-head"><span>Last 6 months</span><em>Avg $144</em></div>
+          <div class="bars"></div>
+        </div>
+        <div class="pcard list">
+          <div class="pc-head"><span>Invoices &amp; payments</span><a href="#" data-toast="Download started (demo).">Download all</a></div>
+          <div class="inv"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- simple placeholders -->
+    <section data-panel="kla" hidden><div class="pcard empty"><h2>Kla Mobile</h2><p>Kla Postpaid 120 · 13.4 of 21 GB left · renews in 11 days.</p><button class="btn btn-blue sm" data-topup>Top up</button></div></section>
+    <section data-panel="internet" hidden><div class="pcard empty"><h2>Internet</h2><p>Fiber Super, 250 Mbps · modem online since 06:12.</p><button class="btn btn-line sm" data-speed>Run speed test</button></div></section>
+    <section data-panel="mitv" hidden><div class="pcard empty"><h2>MiTV</h2><p>MiTV Basic + Family pack · 130+ channels.</p><a class="btn btn-line sm" href="#" data-toast="Channel lineup opens here (demo).">Channel lineup</a></div></section>
+    <section data-panel="support" hidden><div class="pcard empty"><h2>Support</h2><p>Customer service 9212 · Outage 9220 · Kla 139 · helpdesk@telbo.net</p><a class="btn btn-blue sm" href="#" data-toast="Problem reported. Ticket #TB-20418 (demo).">Report a problem</a></div></section>
+  </main>
+</div>
+
+<!-- Autopay drawer -->
+<div class="drawer-bg" id="autopay" hidden>
+  <aside class="drawer" role="dialog" aria-modal="true" aria-labelledby="ap-h">
+    <div class="dr-head"><h2 id="ap-h">Autopay</h2><button class="x" data-close-autopay aria-label="Close">×</button></div>
+    <p>Never miss a due date. We pay your Telbo bill automatically and email you a receipt.</p>
+    <label class="ap-box"><span><b>Autopay is on</b><small>Starting with your Dec 1 bill</small></span><span class="toggle"><input type="checkbox" id="ap-toggle" checked><i></i></span></label>
+    <h3>Pay with</h3>
+    <div class="ap-card"><span class="cardchip">VISA</span><span><b>Card ending •• 4821</b><small>Saved payment method</small></span><button class="link" data-toast="Card change opens here (demo).">Change</button></div>
+    <h3>When to pay</h3>
+    <div class="ap-when" role="radiogroup">
+      <button role="radio" aria-checked="true" data-when="due"><b>On the due date</b><small>1st of the month</small></button>
+      <button role="radio" aria-checked="false" data-when="set"><b>On a set day</b><small>Choose a date</small></button>
+    </div>
+    <label class="ap-row"><span>Reminder email 3 days before</span><span class="toggle"><input type="checkbox" checked><i></i></span></label>
+    <button class="btn btn-blue full" data-save-autopay>Save autopay</button>
+  </aside>
+</div>
+<div class="toast" id="toast" role="status" hidden></div>
+<div class="loader" id="loader" hidden><span class="mark mark-blue"><img src="img/logo-footer.png" alt=""></span><i></i><p>Back to telbo.net…</p></div>
+<script src="portal.js?v=4"></script>
+</body>
+</html>
