@@ -14,4 +14,9 @@
     e.preventDefault(); close(); $('#loader').hidden = false;
     setTimeout(() => { location.href = 'portal.html'; }, 1100);
   });
+  const header = document.querySelector('header');
+  const mb = document.querySelector('.menu-btn');
+  const setMenu = (on) => { header.classList.toggle('menu-open', on); mb.setAttribute('aria-expanded', on); };
+  mb.addEventListener('click', () => setMenu(!header.classList.contains('menu-open')));
+  document.querySelectorAll('#main-nav a').forEach((a) => a.addEventListener('click', () => setMenu(false)));
 })();

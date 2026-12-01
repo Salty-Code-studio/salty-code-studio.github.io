@@ -23,7 +23,7 @@ h1,h2{font-family:Manrope,sans-serif !important;font-weight:300 !important}
 h1 *,h2 *{font-family:inherit !important;font-weight:inherit !important}
 span[style*="letter-spacing: 3px"],span[style*="letter-spacing:3px"]{display:none !important}
 </style>
-<link rel="stylesheet" href="site.css?v=12">
+<link rel="stylesheet" href="site.css?v=13">
 <link rel="stylesheet" href="login.css?v=1">
 </head>
 <body>
@@ -53,7 +53,7 @@ span[style*="letter-spacing: 3px"],span[style*="letter-spacing:3px"]{display:non
 <input id="site-search" type="search" placeholder="Search plans, help…" style="flex: 1; min-width: 0; border: none; background: transparent; font-size: 14px; color: #16171A; outline: none; height: 100%">
 <button type="submit" class="btn-dark" style="flex: none; border: none; height: 30px; padding: 0 12px; border-radius: 999px; font-weight: 700; font-size: 12px; cursor: pointer">Search</button>
 </form>
-<nav aria-label="Main" style="display: flex; flex-wrap: wrap; gap: 4px 12px; align-items: center; flex-grow: 1">
+<nav id="main-nav" aria-label="Main" style="display: flex; flex-wrap: wrap; gap: 4px 12px; align-items: center; flex-grow: 1">
 <a href="#plans" style="padding: 10px 14px; text-decoration: none; color: #16171A; font-size: 18px">Plans</a>
 <a href="#why-h" style="padding: 10px 14px; text-decoration: none; color: #16171A; font-size: 18px">Discover</a>
 <a href="#help" style="padding: 10px 14px; text-decoration: none; color: #16171A; font-size: 18px">Support</a>
@@ -63,6 +63,7 @@ span[style*="letter-spacing: 3px"],span[style*="letter-spacing:3px"]{display:non
 <svg aria-hidden="true" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18v12H3z M3 10h18 M7 15h3"></path></svg>Pay bill</a>
 <a href="#quick" data-open-login style="display: flex; flex-direction: column; align-items: center; gap: 4px; padding: 6px 12px; min-width: 64px; text-decoration: none; color: #16171A; font-size: 13px">
 <svg aria-hidden="true" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"></circle><path d="M4 21c0-4 4-6 8-6s8 2 8 6"></path></svg>My Telbo</a>
+<button type="button" class="menu-btn" aria-label="Menu" aria-expanded="false" aria-controls="main-nav"><span></span><span></span><span></span></button>
 </div>
 </div>
 </header>
@@ -365,6 +366,6 @@ span[style*="letter-spacing: 3px"],span[style*="letter-spacing:3px"]{display:non
   </div>
 </div>
 <div class="loader" id="loader" hidden><img src="img/logo-footer.png" alt=""><i></i><p>Bon dia! Loading My Telbo…</p></div>
-<script src="login.js?v=1"></script>
+<script src="login.js?v=2"></script>
 </body>
 </html>
