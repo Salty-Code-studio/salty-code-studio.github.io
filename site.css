@@ -1,0 +1,32 @@
+html{scroll-behavior:smooth}
+body{background:#FFFFFF;overflow-x:hidden}
+.demo-bar{background:#0E0F11;color:#B9B4A8;font-size:12px;text-align:center;padding:6px 16px}
+.demo-bar a{color:#F8E39A}
+.tile{transition:transform .2s ease,box-shadow .2s ease}
+.tile:hover{transform:translateY(-3px);box-shadow:0 16px 36px rgba(14,15,17,0.12)!important}
+.tiers button{transition:padding .2s ease,background .2s ease}
+@media (max-width:760px){
+  #hero-h{font-size:46px!important;letter-spacing:-1px!important}
+  #top p{font-size:20px!important}
+  #top > div{padding:56px 16px!important;min-height:0!important;gap:32px!important}
+  #top{min-height:0!important}
+  h2{font-size:34px!important;letter-spacing:-0.6px!important}
+  #why-h{font-size:40px!important}
+  section > div:not(.gold-line){padding-left:16px!important;padding-right:16px!important}
+  #plans > div,#home > div,#help > div,#biz > div,section[aria-labelledby="kla-h"] > div:not(.gold-line){padding-top:64px!important;padding-bottom:64px!important}
+  section[aria-labelledby="why-h"] > div{padding-top:72px!important;padding-bottom:56px!important;gap:96px!important}
+  .tiers span[style*="font-size: 56px"]{font-size:38px!important}
+  .tiers span[style*="font-size: 30px"]{font-size:22px!important}
+  .tiers button{padding-left:6px!important;padding-right:6px!important}
+  img[src="img/woman.jpg"]{height:420px!important}
+  img[src="img/family.jpg"]{height:360px!important}
+  section[aria-labelledby="kla-h"] .glass[style*="left: -16px"]{left:12px!important}
+  header img{height:40px!important}
+  header > div{padding:10px 16px!important;gap:6px 12px!important;justify-content:space-between}
+  header form[role="search"]{display:none!important}
+  header nav{order:3;flex-basis:100%!important;gap:0 4px!important}
+  header nav a{font-size:16px!important;padding:6px 10px 6px 0!important}
+  header a[href="#quick"]{padding:4px 6px!important;min-width:0!important;font-size:12px!important}
+  header a[href="#quick"] svg{width:22px;height:22px}
+  body > div:nth-of-type(2) > div:first-child > div{justify-content:space-between!important;padding:6px 16px!important}
+}
